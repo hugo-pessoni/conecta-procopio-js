@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Área administrativa da Conecta Procópio: cadastro de usuários.">
+  <title>Adm | Conecta Procópio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/adm.js" defer></script>
+</head>
+<body class="pagina-form">
+
+  <header class="cabecalho">
+    <a href="index.html" class="logo">
+      <img src="figs/logo.svg" alt="Logo da Conecta Procópio: um computador sorrindo" width="48" height="48">
+      <span>Conecta Procópio</span>
+    </a>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#cursos">Cursos</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+        <li><a href="adm.html" class="link-adm ativo" aria-current="page"><i class="material-icons">admin_panel_settings</i> Adm</a></li>
+        <li><a href="login.html" class="botao-menu">Entrar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="conteudo-adm">
+
+    <section class="caixa-form">
+      <h1>Cadastro de usuários</h1>
+      <p>Área administrativa: cadastre os usuários que terão acesso à aplicação.</p>
+
+      <form id="form-usuario" novalidate>
+        <label for="nome">Nome do usuário</label>
+        <input type="text" id="nome" name="nome" placeholder="Ex.: Maria da Silva" maxlength="80" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="maria@email.com" maxlength="120" required>
+
+        <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+
+        <div class="grupo-botoes">
+          <button type="submit" id="botao-cadastrar" class="botao">
+            <i class="material-icons">person_add</i> Cadastrar
+          </button>
+          <button type="button" id="botao-limpar" class="botao botao-secundario">
+            <i class="material-icons">backspace</i> Limpar campos
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="caixa-lista" aria-labelledby="titulo-lista">
+      <div class="lista-topo">
+        <h2 id="titulo-lista">Usuários cadastrados</h2>
+        <span id="contador" class="etiqueta">0 usuários</span>
+      </div>
+
+      <div class="pesquisa">
+        <label for="campo-pesquisa">Pesquisar por</label>
+        <select id="campo-pesquisa">
+          <option value="nome">Nome</option>
+          <option value="email">E-mail</option>
+        </select>
+        <label for="texto-pesquisa" class="oculto">Texto da pesquisa</label>
+        <input type="search" id="texto-pesquisa" placeholder="Digite para pesquisar...">
+      </div>
+
+      <ul id="lista-usuarios" class="lista-usuarios"></ul>
+
+      <p id="lista-vazia" class="lista-vazia">Nenhum usuário cadastrado ainda.</p>
+
+      <button type="button" id="botao-excluir-todos" class="botao botao-perigo">
+        <i class="material-icons">delete_sweep</i> Excluir todos
+      </button>
+    </section>
+
+  </main>
+
+  <footer id="contato" class="rodape">
+    <div class="rodape-coluna">
+      <h3>Conecta Procópio</h3>
+      <p>ONG fictícia criada para os Projetos 1 e 2 de Programação Web Front-End (UTFPR).</p>
+    </div>
+    <div class="rodape-coluna">
+      <h3>Contato</h3>
+      <p><i class="material-icons">mail</i> <a href="mailto:contato@conectaprocopio.org">contato@conectaprocopio.org</a></p>
+      <p><i class="material-icons">place</i> Cornélio Procópio, PR</p>
+    </div>
+    <div class="rodape-coluna">
+      <h3>Equipe</h3>
+      <p>Hugo Rafael Pessoni Batista – <a href="https://hugo-pessoni.github.io/cv-css-hugo/" target="_blank">Currículo</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
