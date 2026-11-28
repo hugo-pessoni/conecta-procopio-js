@@ -8,6 +8,7 @@ Website de uma ONG fictícia de **inclusão digital** em Cornélio Procópio –
 |---|---|
 | 🌐 **Site publicado (Projeto 2)** | https://hugo-pessoni.github.io/conecta-procopio-js/ |
 | ⚙️ **Página Adm (Projeto 2)** | https://hugo-pessoni.github.io/conecta-procopio-js/adm.html |
+| 🎬 **Vídeo de apresentação (Projeto 2)** | https://youtu.be/dsYCwFZkcy4 |
 | 🗃️ **Projeto 1 (HTML e CSS)** | [repositório](https://github.com/hugo-pessoni/conecta-procopio) · [site](https://hugo-pessoni.github.io/conecta-procopio/) · [vídeo](https://youtu.be/QDiKWu-luj4) |
 | 👤 **Integrante** | Hugo Rafael Pessoni Batista ([currículo](https://hugo-pessoni.github.io/cv-css-hugo/)) |
 
